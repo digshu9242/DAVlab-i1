@@ -1,26 +1,33 @@
 # DAV Lab Programs
 
-A collection of Data Analytics and Visualization lab notebooks. The original exercises in this repository already cover NumPy/Pandas, EDA, plotting, data processing, outliers, feature engineering, and clustering. This update adds three algorithm topics that were not represented in those notebooks: decision-tree classification, logistic regression, and linear regression.
+This repository contains all the programs and notebooks I have completed for my Data Analytics and Visualization (DAV) lab. Each notebook records a lab exercise and demonstrates the Python techniques I practiced.
 
-## Setup
+## Notebooks
 
-Use Python 3.10 or newer. Install the packages listed in [`requirements.txt`](requirements.txt), then launch Jupyter:
+- `week1_np&pd_ci024.ipynb` — introductory NumPy arrays and Pandas dataframes, including indexing, slicing, and basic calculations.
+- `week2_EDAop_ci024.ipynb` — exploratory data analysis with Pandas: inspecting a dataset, calculating summaries, checking missing values and duplicates, filtering, sorting, grouping, combining, and merging data.
+- `week3_DAVplots_ci024.ipynb` — data visualizations, including distribution and relationship plots using Iris data.
+- `week4_Pdprocessing_ci024.ipynb` — data processing practice: filling missing values and encoding categorical columns.
+- `week5_outliers_CI024.ipynb` — detecting and treating outliers with boxplots, the IQR method, and z-scores.
+- `feature_engineering.ipynb` — normalizing and standardizing features, applying PCA, and visualizing the transformed data.
+- `hirerarchial_xlustering.ipynb` — hierarchical clustering with standardized features, a dendrogram, cluster assignments, and cluster summaries.
+- `k_means_clustering.ipynb` — K-means clustering on customer data, using the elbow method to help choose the number of clusters.
+- `decision_tree_breast_cancer.ipynb` — training and evaluating a decision-tree classifier with scikit-learn's built-in breast-cancer dataset.
+- `logistic_regression_synthetic_health.ipynb` — a logistic-regression classification exercise using simulated data. The data is synthetic and is not for health or clinical use.
+- `linear_regression_diabetes.ipynb` — comparing simple and multiple linear regression using scikit-learn's built-in diabetes dataset.
+
+## Supporting files
+
+- `custom_customer_data.csv` — the sample customer dataset used by `k_means_clustering.ipynb`.
+- `requirements.txt` — Python packages used by the notebooks.
+
+## Running the notebooks
+
+Install the dependencies and start Jupyter:
 
 ```bash
 python -m pip install -r requirements.txt
 jupyter lab
 ```
 
-Run a notebook from top to bottom. Some of the existing notebooks read local CSV files that are not included; review each notebook's first data-loading cell and provide the required file or update its path.
-
-## Newly added notebooks
-
-- `decision_tree_breast_cancer.ipynb` uses scikit-learn's built-in Wisconsin breast-cancer dataset to demonstrate a stratified train/test split, a shallow decision tree, classification metrics, a confusion matrix, and feature importance. It is an educational example, not a diagnostic tool.
-- `logistic_regression_synthetic_health.ipynb` demonstrates feature scaling, logistic regression, classification metrics, ROC/AUC, and coefficients using explicitly synthetic data. Its labels have no health or clinical meaning.
-- `linear_regression_diabetes.ipynb` compares simple and multiple linear regression using scikit-learn's built-in diabetes dataset. Its target is a disease-progression measure, not glucose.
-
-These additions are original implementations. Similar EDA, missing-value, feature-scaling, outlier, Iris-visualization, and clustering examples were not added because those concepts are already represented in the existing notebooks.
-
-## Existing notebooks
-
-The notebooks already in this repository remain unchanged: `week1_np&pd_ci024.ipynb`, `week2_EDAop_ci024.ipynb`, `week3_DAVplots_ci024.ipynb`, `week4_Pdprocessing_ci024.ipynb`, `week5_outliers_CI024.ipynb`, `feature_engineering.ipynb`, `hirerarchial_xlustering.ipynb`, and `k_means_clustering.ipynb`. The included `custom_customer_data.csv` is used by the customer-data K-means notebook.
+Some notebooks expect additional CSV files that are not included here, or contain file paths from the computer where they were created. Before running those notebooks, check the first data-loading cells and provide the required dataset or update its path.
